@@ -50,8 +50,4 @@ Move your fixed OBB's to the folder it made in
 
 Then you are Done! 
 
-       ♡   ╱|、
-      ૮  -   ՛ )      (`   -  7
-       /   ⁻  ៸|       |、⁻〵
- 乀 (ˍ, ل ل      じしˍ,)ノ
 ╰══• ೋ•✧๑♡๑✧•ೋ •══╯
